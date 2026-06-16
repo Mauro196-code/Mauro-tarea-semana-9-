@@ -1,0 +1,21 @@
+Sistema operativo: Administra
+ los recursos del computador
+  y permite ejecutar programas. Es la base del
+   funcionamiento del servidor.
+
+   Node.js: Permite ejecutar
+    JavaScript fuera del
+     navegador. Se usa para crear
+      servidores web.
+
+      Aplicación server.js: Contiene
+       el código del servidor. Define
+        cómo responder a las
+         solicitudes.
+
+         Puerto: Es el canal por donde
+          el servidor recibe conexiones. Cada servicio
+           usa un número específico.
+
+           Logs: Registran eventos y
+            errores del servidor. Ayudan    monitorear su   funcionamiento.
